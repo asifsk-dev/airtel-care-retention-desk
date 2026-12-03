@@ -224,3 +224,6 @@ __marimo__/
 
 # database
 data/care.db
+
+# vs code settings
+.vscode/

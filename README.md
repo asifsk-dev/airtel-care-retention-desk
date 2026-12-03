@@ -5,4 +5,5 @@ Masai Capstone project: an offline Python pipeline on synthetic Airtel-style tel
 ```
 pip install -r requirements.txt
 python generate_data.py
+python part_a_ingest.py
 ```
