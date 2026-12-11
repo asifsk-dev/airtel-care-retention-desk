@@ -86,5 +86,6 @@ def report_stage(stage, path):
 
 if __name__ == "__main__":
     rows = report_stage("raw", "data/raw_subscribers.csv")
+    rows += report_stage("clean", "data/clean/subscribers.csv")
     report = pd.DataFrame(rows, columns=["stage", "field", "rule", "violations"])
     report.to_csv("outputs/validation_report.csv", index=False)
